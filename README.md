@@ -2,7 +2,7 @@
 
 
 
-### 🎓 3rd Year B.Tech Computer Science Student
+### 🎓 4th Year B.Tech Computer Science Student
 I am a passionate developer focused on building scalable applications and exploring the cutting edge of AI. Currently, I am bridging the gap between core software development and Generative AI.
 
 
@@ -27,16 +27,16 @@ I am a passionate developer focused on building scalable applications and explor
 
 ### 🛠️ Tech Stack & Tools
 
-* **Languages:** Python (Advanced), SQL, C++
+* **Languages:** Python , SQL, C++
 * **AI/ML:** Generative AI Fundamentals
 * **Databases:** MySQL, Relational Database Management 
-* **Tools:** Git, GitHub, VS Code, Linux
+* **Tools:** Git, GitHub, VS Code
 
 
 
 ### 🤝 Let's Connect!
 
-I am currently **actively looking for internship opportunities** where I can contribute my skills in Python development, AI, or Full-stack engineering.
+I am currently **actively looking for internship and job opportunities** where I can contribute my skills in Python development, AI, or Full-stack engineering.
 
 * 📫 **Email:** prashantmishra.300406@gmail.com
 * 💼 **LinkedIn:** www.linkedin.com/in/prashant-mishra-pm290406
